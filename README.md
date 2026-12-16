@@ -9,7 +9,7 @@
 ![Jira](https://img.shields.io/badge/-Jira-090909?style=for-the-badge&logo=jira&logoColor=47C5FB)
 ![Postman](https://img.shields.io/badge/-Postman-090909?style=for-the-badge&logo=Postman&logoColor=097CDB)
 ![DevTools](https://img.shields.io/badge/-DevTools-090909?style=for-the-badge&logo=DevTools&logoColor=E5D3FF)
-![RHEL]()
+![RHEL](https://img.shields.io/badge/-DevTools-090909?style=for-the-badge&logo=DevTools&logoColor=E5D3FF)
 
 ### Socials:
 [![Telegram](https://img.shields.io/badge/-Telegram-090909?style=for-the-badge&logo=telegram&logoColor=27A0D9)](https://t.me/v1adeh)
